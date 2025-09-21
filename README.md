@@ -1,0 +1,2 @@
+# reduxLib
+Redux pattern library
